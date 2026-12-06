@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CardioGen, monitor cardiaco de bajo consumo eléctrico. Conoce sus beneficios, planes y costos.">
+  <meta name="theme-color" content="#587042">
+  <title>CardioGen | Monitor Cardiaco</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Encabezado fijo con navegación -->
+  <header class="site-header" id="encabezado">
+    <div class="contenedor nav-contenedor">
+      <a href="#inicio" class="marca" aria-label="CardioGen inicio">
+        <img src="Assests/CardioGen_logo.png" alt="CardioGen Monitor Cardiaco" class="marca-img">
+      </a>
+      <button class="menu-boton" id="menu-boton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="#que-es">Qué es</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#planes">Planes</a>
+        <a href="#costos">Costos</a>
+        <a href="#contacto" class="boton-nav">Solicitar info</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Sección de inicio con logo animado -->
+    <section class="hero" id="inicio">
+      <div class="hero-fondo" aria-hidden="true">
+        <span class="mancha mancha-1"></span>
+        <span class="mancha mancha-2"></span>
+      </div>
+      <div class="contenedor hero-contenido">
+        <div class="hero-logo-caja">
+          <img src="Assests/CardioGen_logo.png" alt="Logo CardioGen Monitor Cardiaco" class="hero-logo">
+        </div>
+
+        <svg class="ecg" viewBox="0 0 800 120" preserveAspectRatio="none" aria-hidden="true">
+          <path class="ecg-linea" pathLength="1"
+            d="M0 60 H250 L265 60 L275 22 L290 98 L302 40 L312 60 H800" />
+        </svg>
+
+        <p class="etiqueta">Monitor cardiaco de bajo consumo</p>
+        <h1 class="titulo-hero">Tecnología que cuida<br><span>tu corazón</span></h1>
+        <p class="texto-hero">
+          CardioGen registra la actividad del corazón con un dispositivo compacto,
+          de bajo consumo eléctrico y lectura clara en pantalla.
+        </p>
+        <div class="acciones">
+          <a href="#planes" class="boton boton-principal">Ver planes</a>
+          <a href="#costos" class="boton boton-secundario">Ver costos</a>
+        </div>
+      </div>
+      <a href="#que-es" class="indicador-scroll" aria-label="Bajar">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Banner con parallax -->
+    <section class="banner" aria-label="Presentación del dispositivo">
+      <div class="banner-marco">
+        <img src="Assests/Banner.jpeg" alt="Dispositivo CardioGen sobre una base de piedra" class="banner-img" id="banner-img">
+      </div>
+    </section>
+
+    <!-- Qué es -->
+    <section class="seccion" id="que-es">
+      <div class="contenedor dos-columnas">
+        <div class="revelar">
+          <p class="etiqueta">Qué es CardioGen</p>
+          <h2 class="titulo-seccion">Un monitor pensado para el día a día</h2>
+          <p class="texto">
+            CardioGen es un monitor cardiovascular diseñado para ser sencillo, portátil y
+            eficiente. Su bajo consumo eléctrico permite usarlo por más tiempo y con menor
+            gasto de energía, sin sacrificar la calidad de la información.
+          </p>
+          <p class="texto">
+            Su carcasa compacta protege el equipo y facilita su traslado, mientras que la
+            pantalla OLED muestra la información de forma clara y legible.
+          </p>
+          <p class="aviso">
+            CardioGen es una herramienta de apoyo. No sustituye el diagnóstico ni la
+            atención de un profesional de la salud.
+          </p>
+        </div>
+        <div class="tarjeta-destacada revelar">
+          <div class="pulso-grande" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="icono-corazon">
+              <path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>
+            </svg>
+          </div>
+          <ul class="lista-datos">
+            <li><strong>Bajo</strong> consumo eléctrico</li>
+            <li><strong>Compacto</strong> y fácil de transportar</li>
+            <li><strong>Pantalla</strong> de lectura clara</li>
+            <li><strong>Producción</strong> de 20 unidades por semana</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="seccion seccion-fondo" id="como-funciona">
+      <div class="contenedor">
+        <div class="encabezado-seccion revelar">
+          <p class="etiqueta">Cómo funciona</p>
+          <h2 class="titulo-seccion">Tres pasos sencillos</h2>
+        </div>
+        <ol class="pasos">
+          <li class="paso revelar">
+            <span class="paso-numero">1</span>
+            <h3>Coloca los electrodos</h3>
+            <p>Ubica los electrodos siguiendo la guía del equipo para captar una señal estable.</p>
+          </li>
+          <li class="paso revelar">
+            <span class="paso-numero">2</span>
+            <h3>El sensor registra</h3>
+            <p>El monitor capta la actividad eléctrica del corazón de forma continua.</p>
+          </li>
+          <li class="paso revelar">
+            <span class="paso-numero">3</span>
+            <h3>Revisa en pantalla</h3>
+            <p>La pantalla OLED muestra la información al instante, con lectura clara.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="seccion" id="beneficios">
+      <div class="contenedor">
+        <div class="encabezado-seccion revelar">
+          <p class="etiqueta">Beneficios</p>
+          <h2 class="titulo-seccion">Pensado para cuidar y durar</h2>
+        </div>
+        <div class="rejilla-beneficios">
+          <article class="beneficio revelar">
+            <div class="icono-caja">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+            </div>
+            <h3>Bajo consumo</h3>
+            <p>Menor gasto de energía para operar el equipo durante más tiempo.</p>
+          </article>
+          <article class="beneficio revelar">
+            <div class="icono-caja">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 18h4"/></svg>
+            </div>
+            <h3>Compacto</h3>
+            <p>Carcasa pequeña y resistente, fácil de trasladar a cualquier espacio.</p>
+          </article>
+          <article class="beneficio revelar">
+            <div class="icono-caja">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Lectura clara</h3>
+            <p>Pantalla OLED con imagen nítida y buen contraste en distintas condiciones.</p>
+          </article>
+          <article class="beneficio revelar">
+            <div class="icono-caja">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Soporte continuo</h3>
+            <p>Acompañamiento en el software y mantenimiento para que el equipo siga funcionando.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section class="seccion seccion-fondo" id="planes">
+      <div class="contenedor">
+        <div class="encabezado-seccion revelar">
+          <p class="etiqueta">Planes</p>
+          <h2 class="titulo-seccion">Elige el plan que necesitas</h2>
+          <p class="texto-centro">Precio por monitor de <strong>$1,680 MXN</strong>, con los mismos beneficios en cada plan.</p>
+        </div>
+
+        <div class="planes">
+          <article class="plan revelar">
+            <h3>Personal</h3>
+            <p class="plan-descripcion">Para uso individual o un consultorio pequeño.</p>
+            <p class="precio"><span class="moneda">$</span>1,680<span class="periodo">MXN por monitor</span></p>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>1 monitor CardioGen</li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Electrodos y accesorios de uso</li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Guía de uso</li>
+            </ul>
+            <a href="#contacto" class="boton boton-secundario boton-bloque">Elegir plan</a>
+          </article>
+
+          <article class="plan plan-destacado revelar">
+            <span class="insignia">Más elegido</span>
+            <h3>Clínica</h3>
+            <p class="plan-descripcion">Para clínicas y equipos que necesitan varias unidades.</p>
+            <p class="precio"><span class="moneda">$</span>33,600<span class="periodo">MXN por 20 monitores</span></p>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>20 monitores CardioGen</li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Producción de 20 unidades por semana</li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Soporte de software</li>
+            </ul>
+            <a href="#contacto" class="boton boton-principal boton-bloque">Solicitar cotización</a>
+          </article>
+
+          <article class="plan revelar">
+            <h3>Empresarial</h3>
+            <p class="plan-descripcion">Para distribuidores y programas de gran volumen.</p>
+            <p class="precio"><span class="moneda">$</span>168,000<span class="periodo">MXN al mes por 100 monitores</span></p>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>100 monitores al mes</li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Mantenimiento de software incluido</li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Transporte y entrega</li>
+            </ul>
+            <a href="#contacto" class="boton boton-secundario boton-bloque">Solicitar cotización</a>
+          </article>
+        </div>
+        <p class="nota-pie revelar">Precios en pesos mexicanos (MXN), antes de impuestos. Sujetos a disponibilidad.</p>
+      </div>
+    </section>
+
+    <!-- Costos -->
+    <section class="seccion" id="costos">
+      <div class="contenedor">
+        <div class="encabezado-seccion revelar">
+          <p class="etiqueta">Costos</p>
+          <h2 class="titulo-seccion">Cómo se calcula el precio</h2>
+          <p class="texto-centro">Costos estimados para una producción mensual de 100 unidades.</p>
+        </div>
+
+        <div class="estadisticas">
+          <div class="estadistica revelar">
+            <p class="estadistica-valor" data-count="1116.70" data-prefijo="$" data-decimales="2">$0</p>
+            <p class="estadistica-texto">Costo promedio por unidad</p>
+          </div>
+          <div class="estadistica revelar">
+            <p class="estadistica-valor" data-count="50" data-sufijo="%" data-decimales="0">0%</p>
+            <p class="estadistica-texto">Margen de utilidad</p>
+          </div>
+          <div class="estadistica revelar">
+            <p class="estadistica-valor" data-count="1680" data-prefijo="$" data-decimales="0">$0</p>
+            <p class="estadistica-texto">Precio al público (redondeado)</p>
+          </div>
+        </div>
+
+        <div class="tarjeta revelar">
+          <h3 class="subtitulo">Distribución del costo total mensual</h3>
+          <p class="texto-pequeno">Total mensual de $111,670 MXN para 100 unidades.</p>
+          <div class="barra-distribucion" role="img" aria-label="Distribución del costo mensual">
+            <div class="barra-parte parte-materia" data-ancho="50.06"></div>
+            <div class="barra-parte parte-mano" data-ancho="11.64"></div>
+            <div class="barra-parte parte-cif" data-ancho="29.66"></div>
+            <div class="barra-parte parte-gastos" data-ancho="8.64"></div>
+          </div>
+          <ul class="leyenda">
+            <li><span class="punto parte-materia"></span>Materia prima directa <strong>$55,900</strong></li>
+            <li><span class="punto parte-mano"></span>Mano de obra directa <strong>$13,000</strong></li>
+            <li><span class="punto parte-cif"></span>Costos indirectos (CIF) <strong>$33,120</strong></li>
+            <li><span class="punto parte-gastos"></span>Gastos mensuales <strong>$9,650</strong></li>
+          </ul>
+        </div>
+
+        <div class="tarjeta revelar">
+          <h3 class="subtitulo">Materia prima directa</h3>
+          <div class="tabla-envoltura">
+            <table>
+              <thead>
+                <tr><th>Concepto</th><th>Por unidad</th><th>20 unidades</th><th>100 unidades (mes)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Arduino</td><td>$140.00</td><td>$2,800.00</td><td>$14,000.00</td></tr>
+                <tr><td>Módulo sensor AD8232</td><td>$175.00</td><td>$3,500.00</td><td>$17,500.00</td></tr>
+                <tr><td>Protoboard (placa)</td><td>$94.00</td><td>$1,880.00</td><td>$9,400.00</td></tr>
+                <tr><td>Carcasa</td><td>$50.00</td><td>$1,000.00</td><td>$5,000.00</td></tr>
+                <tr><td>Pantalla OLED</td><td>$100.00</td><td>$2,000.00</td><td>$10,000.00</td></tr>
+                <tr class="fila-total"><td>Total materia prima directa</td><td>$559.00</td><td>$11,180.00</td><td>$55,900.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="doble">
+          <div class="tarjeta revelar">
+            <h3 class="subtitulo">Mano de obra directa</h3>
+            <div class="tabla-envoltura">
+              <table>
+                <thead>
+                  <tr><th>Puesto</th><th>Salario mensual</th><th>Horario</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Ensamblador (1)</td><td>$6,000 ($300 por día)</td><td>Lunes a viernes, 8:00 am a 3:30 pm</td></tr>
+                  <tr><td>Tester (1)</td><td>$7,000 ($350 por día)</td><td>Lunes a viernes, 8:00 am a 3:30 pm</td></tr>
+                  <tr class="fila-total"><td>Total</td><td>$13,000</td><td></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tarjeta revelar">
+            <h3 class="subtitulo">Gastos mensuales estimados</h3>
+            <div class="tabla-envoltura">
+              <table>
+                <thead>
+                  <tr><th>Gasto</th><th>Mensual</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Electricidad</td><td>$1,000.00</td></tr>
+                  <tr><td>Agua</td><td>$200.00</td></tr>
+                  <tr><td>Internet</td><td>$500.00</td></tr>
+                  <tr><td>Material de oficina</td><td>$250.00</td></tr>
+                  <tr><td>Mantenimiento de software</td><td>$1,500.00</td></tr>
+                  <tr><td>Transporte y entrega</td><td>$200.00</td></tr>
+                  <tr><td>Renta de local</td><td>$6,000.00</td></tr>
+                  <tr class="fila-total"><td>Total de gastos mensuales</td><td>$9,650.00</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="tarjeta revelar">
+          <h3 class="subtitulo">Costos indirectos de fabricación (CIF) mensuales</h3>
+          <div class="tabla-envoltura">
+            <table>
+              <thead>
+                <tr><th>Concepto</th><th>Por unidad</th><th>100 unidades (mes)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Jumpers</td><td>$100.00</td><td>$10,000.00</td></tr>
+                <tr><td>Electrodos (3)</td><td>$80.00</td><td>$8,000.00</td></tr>
+                <tr><td>Tornillos (6)</td><td>$3.00 c/u</td><td>$600.00</td></tr>
+                <tr class="fila-subtotal"><td>Materia prima indirecta (MPI)</td><td>$183.00</td><td>$18,300.00</td></tr>
+                <tr><td>Operador de soporte al software (lunes a sábado, 7:00 am a 4:00 pm)</td><td>$72.00</td><td>$7,200.00</td></tr>
+                <tr><td>Monitor de PC</td><td>$20.00</td><td>$2,000.00</td></tr>
+                <tr><td>CPU</td><td>$50.00</td><td>$5,000.00</td></tr>
+                <tr><td>Mouse</td><td>$1.00</td><td>$100.00</td></tr>
+                <tr><td>Teclado</td><td>$1.20</td><td>$120.00</td></tr>
+                <tr><td>Bocinas</td><td>$4.00</td><td>$400.00</td></tr>
+                <tr class="fila-subtotal"><td>Subtotal equipo de cómputo</td><td>$76.20</td><td>$7,620.00</td></tr>
+                <tr class="fila-total"><td>Total CIF</td><td>$331.20</td><td>$33,120.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="tarjeta tarjeta-resumen revelar">
+          <h3 class="subtitulo">Costo total mensual</h3>
+          <div class="tabla-envoltura">
+            <table>
+              <tbody>
+                <tr><td>Materia prima directa</td><td>$55,900.00</td></tr>
+                <tr><td>Mano de obra directa</td><td>$13,000.00</td></tr>
+                <tr><td>Costos indirectos de fabricación (CIF)</td><td>$33,120.00</td></tr>
+                <tr><td>Gastos mensuales estimados</td><td>$9,650.00</td></tr>
+                <tr class="fila-total"><td>Costo total mensual</td><td>$111,670.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="calculo">
+            Unidades producidas: 100. Costo promedio por unidad: $1,116.70.
+            Con un margen de utilidad del 50%, el precio al público es de $1,675.05,
+            redondeado a <strong>$1,680 MXN</strong> por monitor.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="seccion seccion-contacto" id="contacto">
+      <div class="contenedor contacto revelar">
+        <img src="Assests/CardioGen_logo.png" alt="" class="contacto-logo" aria-hidden="true">
+        <h2 class="titulo-seccion">¿Listo para cuidar tu corazón?</h2>
+        <p class="texto">Solicita tu cotización y te ayudamos a elegir el plan adecuado para tu consultorio, clínica o programa.</p>
+        <div class="acciones">
+          <a href="#planes" class="boton boton-principal">Ver planes</a>
+          <a href="#inicio" class="boton boton-secundario">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-contenedor">
+      <img src="Assests/CardioGen_logo.png" alt="CardioGen" class="pie-logo">
+      <p>&copy; 2026 CardioGen. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
