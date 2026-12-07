@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CardioGen, monitor cardiaco de bajo consumo eléctrico. Conoce sus beneficios, planes y costos.">
+  <meta name="description" content="CardioGen, monitor cardiaco de bajo consumo eléctrico. Conoce sus beneficios, planes y videos de primeros auxilios.">
   <meta name="theme-color" content="#587042">
   <title>CardioGen | Monitor Cardiaco</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -20,6 +20,10 @@
       <a href="#inicio" class="marca" aria-label="CardioGen inicio">
         <img src="Assests/CardioGen_logo.png" alt="CardioGen Monitor Cardiaco" class="marca-img">
       </a>
+      <button type="button" class="carrito-boton" id="abrir-carrito" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 8H7"/><circle cx="10" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg>
+        <span class="carrito-contador" id="carrito-contador">0</span>
+      </button>
       <button class="menu-boton" id="menu-boton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
         <span></span><span></span><span></span>
       </button>
@@ -27,9 +31,10 @@
         <a href="#que-es">Qué es</a>
         <a href="#como-funciona">Cómo funciona</a>
         <a href="#beneficios">Beneficios</a>
+        <a href="#paquete">Paquete</a>
         <a href="#planes">Planes</a>
-        <a href="#costos">Costos</a>
-        <a href="#contacto" class="boton-nav">Solicitar info</a>
+        <a href="#rcp">RCP</a>
+        <a href="#contacto" class="boton-nav">Contacto</a>
       </nav>
     </div>
   </header>
@@ -60,7 +65,7 @@
         </p>
         <div class="acciones">
           <a href="#planes" class="boton boton-principal">Ver planes</a>
-          <a href="#costos" class="boton boton-secundario">Ver costos</a>
+          <a href="#rcp" class="boton boton-secundario">Videos de RCP</a>
         </div>
       </div>
       <a href="#que-es" class="indicador-scroll" aria-label="Bajar">
@@ -229,162 +234,206 @@
       </div>
     </section>
 
-    <!-- Costos -->
-    <section class="seccion" id="costos">
+    <!-- Paquete y tienda -->
+    <section class="seccion" id="paquete">
       <div class="contenedor">
         <div class="encabezado-seccion revelar">
-          <p class="etiqueta">Costos</p>
-          <h2 class="titulo-seccion">Cómo se calcula el precio</h2>
-          <p class="texto-centro">Costos estimados para una producción mensual de 100 unidades.</p>
+          <p class="etiqueta">Tu paquete</p>
+          <h2 class="titulo-seccion">Qué incluye CardioGen</h2>
+          <p class="texto-centro">Todo lo necesario para empezar a registrar la actividad del corazón.</p>
         </div>
 
-        <div class="estadisticas">
-          <div class="estadistica revelar">
-            <p class="estadistica-valor" data-count="1116.70" data-prefijo="$" data-decimales="2">$0</p>
-            <p class="estadistica-texto">Costo promedio por unidad</p>
-          </div>
-          <div class="estadistica revelar">
-            <p class="estadistica-valor" data-count="50" data-sufijo="%" data-decimales="0">0%</p>
-            <p class="estadistica-texto">Margen de utilidad</p>
-          </div>
-          <div class="estadistica revelar">
-            <p class="estadistica-valor" data-count="1680" data-prefijo="$" data-decimales="0">$0</p>
-            <p class="estadistica-texto">Precio al público (redondeado)</p>
-          </div>
-        </div>
-
-        <div class="tarjeta revelar">
-          <h3 class="subtitulo">Distribución del costo total mensual</h3>
-          <p class="texto-pequeno">Total mensual de $111,670 MXN para 100 unidades.</p>
-          <div class="barra-distribucion" role="img" aria-label="Distribución del costo mensual">
-            <div class="barra-parte parte-materia" data-ancho="50.06"></div>
-            <div class="barra-parte parte-mano" data-ancho="11.64"></div>
-            <div class="barra-parte parte-cif" data-ancho="29.66"></div>
-            <div class="barra-parte parte-gastos" data-ancho="8.64"></div>
-          </div>
-          <ul class="leyenda">
-            <li><span class="punto parte-materia"></span>Materia prima directa <strong>$55,900</strong></li>
-            <li><span class="punto parte-mano"></span>Mano de obra directa <strong>$13,000</strong></li>
-            <li><span class="punto parte-cif"></span>Costos indirectos (CIF) <strong>$33,120</strong></li>
-            <li><span class="punto parte-gastos"></span>Gastos mensuales <strong>$9,650</strong></li>
-          </ul>
-        </div>
-
-        <div class="tarjeta revelar">
-          <h3 class="subtitulo">Materia prima directa</h3>
-          <div class="tabla-envoltura">
-            <table>
-              <thead>
-                <tr><th>Concepto</th><th>Por unidad</th><th>20 unidades</th><th>100 unidades (mes)</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>Arduino</td><td>$140.00</td><td>$2,800.00</td><td>$14,000.00</td></tr>
-                <tr><td>Módulo sensor AD8232</td><td>$175.00</td><td>$3,500.00</td><td>$17,500.00</td></tr>
-                <tr><td>Protoboard (placa)</td><td>$94.00</td><td>$1,880.00</td><td>$9,400.00</td></tr>
-                <tr><td>Carcasa</td><td>$50.00</td><td>$1,000.00</td><td>$5,000.00</td></tr>
-                <tr><td>Pantalla OLED</td><td>$100.00</td><td>$2,000.00</td><td>$10,000.00</td></tr>
-                <tr class="fila-total"><td>Total materia prima directa</td><td>$559.00</td><td>$11,180.00</td><td>$55,900.00</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="doble">
-          <div class="tarjeta revelar">
-            <h3 class="subtitulo">Mano de obra directa</h3>
-            <div class="tabla-envoltura">
-              <table>
-                <thead>
-                  <tr><th>Puesto</th><th>Salario mensual</th><th>Horario</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td>Ensamblador (1)</td><td>$6,000 ($300 por día)</td><td>Lunes a viernes, 8:00 am a 3:30 pm</td></tr>
-                  <tr><td>Tester (1)</td><td>$7,000 ($350 por día)</td><td>Lunes a viernes, 8:00 am a 3:30 pm</td></tr>
-                  <tr class="fila-total"><td>Total</td><td>$13,000</td><td></td></tr>
-                </tbody>
-              </table>
+        <div class="rejilla-paquete">
+          <article class="item-paquete revelar">
+            <div class="icono-caja">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><rect x="8" y="6" width="8" height="5" rx="1"/><path d="M9 15h6"/></svg>
             </div>
-          </div>
-
-          <div class="tarjeta revelar">
-            <h3 class="subtitulo">Gastos mensuales estimados</h3>
-            <div class="tabla-envoltura">
-              <table>
-                <thead>
-                  <tr><th>Gasto</th><th>Mensual</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td>Electricidad</td><td>$1,000.00</td></tr>
-                  <tr><td>Agua</td><td>$200.00</td></tr>
-                  <tr><td>Internet</td><td>$500.00</td></tr>
-                  <tr><td>Material de oficina</td><td>$250.00</td></tr>
-                  <tr><td>Mantenimiento de software</td><td>$1,500.00</td></tr>
-                  <tr><td>Transporte y entrega</td><td>$200.00</td></tr>
-                  <tr><td>Renta de local</td><td>$6,000.00</td></tr>
-                  <tr class="fila-total"><td>Total de gastos mensuales</td><td>$9,650.00</td></tr>
-                </tbody>
-              </table>
+            <h3>Prototipo CardioGen</h3>
+            <p>Monitor compacto con pantalla OLED y carcasa resistente, listo para usarse.</p>
+          </article>
+          <article class="item-paquete revelar">
+            <div class="icono-caja">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3.5"/><circle cx="16" cy="16" r="3.5"/><path d="M10.5 10.5 13.5 13.5"/></svg>
             </div>
-          </div>
+            <h3>Electrodos</h3>
+            <p>Juego de electrodos para captar la señal del corazón de forma estable.</p>
+          </article>
+          <article class="item-paquete revelar">
+            <div class="icono-caja">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h5"/></svg>
+            </div>
+            <h3>Manual de uso</h3>
+            <p>Guía paso a paso para colocar los electrodos y leer la información en pantalla.</p>
+          </article>
         </div>
 
-        <div class="tarjeta revelar">
-          <h3 class="subtitulo">Costos indirectos de fabricación (CIF) mensuales</h3>
-          <div class="tabla-envoltura">
-            <table>
-              <thead>
-                <tr><th>Concepto</th><th>Por unidad</th><th>100 unidades (mes)</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>Jumpers</td><td>$100.00</td><td>$10,000.00</td></tr>
-                <tr><td>Electrodos (3)</td><td>$80.00</td><td>$8,000.00</td></tr>
-                <tr><td>Tornillos (6)</td><td>$3.00 c/u</td><td>$600.00</td></tr>
-                <tr class="fila-subtotal"><td>Materia prima indirecta (MPI)</td><td>$183.00</td><td>$18,300.00</td></tr>
-                <tr><td>Operador de soporte al software (lunes a sábado, 7:00 am a 4:00 pm)</td><td>$72.00</td><td>$7,200.00</td></tr>
-                <tr><td>Monitor de PC</td><td>$20.00</td><td>$2,000.00</td></tr>
-                <tr><td>CPU</td><td>$50.00</td><td>$5,000.00</td></tr>
-                <tr><td>Mouse</td><td>$1.00</td><td>$100.00</td></tr>
-                <tr><td>Teclado</td><td>$1.20</td><td>$120.00</td></tr>
-                <tr><td>Bocinas</td><td>$4.00</td><td>$400.00</td></tr>
-                <tr class="fila-subtotal"><td>Subtotal equipo de cómputo</td><td>$76.20</td><td>$7,620.00</td></tr>
-                <tr class="fila-total"><td>Total CIF</td><td>$331.20</td><td>$33,120.00</td></tr>
-              </tbody>
-            </table>
+        <div class="encabezado-seccion tienda-encabezado revelar">
+          <h3 class="subtitulo-tienda">Agrega a tu carrito</h3>
+        </div>
+        <div class="rejilla-productos">
+          <article class="producto revelar">
+            <span class="insignia">Paquete completo</span>
+            <h3>Kit CardioGen</h3>
+            <p class="plan-descripcion">Prototipo + electrodos + manual de uso.</p>
+            <p class="precio producto-precio"><span class="moneda">$</span>1,680<span class="periodo">MXN</span></p>
+            <button type="button" class="boton boton-principal boton-bloque boton-agregar" data-id="kit-cardiogen" data-nombre="Kit CardioGen" data-precio="1680">Agregar al carrito</button>
+          </article>
+          <article class="producto revelar">
+            <h3>Electrodos de repuesto</h3>
+            <p class="plan-descripcion">Paquete de 3 electrodos adicionales.</p>
+            <p class="precio producto-precio"><span class="moneda">$</span>150<span class="periodo">MXN</span></p>
+            <button type="button" class="boton boton-secundario boton-bloque boton-agregar" data-id="electrodos-repuesto" data-nombre="Electrodos de repuesto" data-precio="150">Agregar al carrito</button>
+          </article>
+        </div>
+        <p class="nota-pie revelar">Compra simulada para demostración. No se realiza ningún cobro.</p>
+      </div>
+    </section>
+
+    <!-- Carrito -->
+    <div class="carrito-fondo" id="carrito-fondo" hidden></div>
+    <aside class="carrito" id="carrito" aria-label="Carrito de compra" aria-hidden="true">
+      <div class="carrito-cabecera">
+        <h2>Tu carrito</h2>
+        <button type="button" class="cerrar-boton" id="cerrar-carrito" aria-label="Cerrar carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <p class="aviso-simulacion">Compra simulada: no se realizará ningún cobro.</p>
+      <ul class="carrito-lista" id="carrito-lista"></ul>
+      <p class="carrito-vacio" id="carrito-vacio">Tu carrito está vacío.</p>
+      <div class="carrito-pie">
+        <div class="fila-total-carrito"><span>Total</span><strong id="carrito-total">$0.00 MXN</strong></div>
+        <button type="button" class="boton boton-principal boton-bloque" id="boton-pagar" disabled>Pagar (simulado)</button>
+      </div>
+    </aside>
+
+    <!-- Pago simulado -->
+    <div class="modal-fondo" id="modal-pago" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-pago">
+        <div id="pago-paso-metodo">
+          <h2 id="titulo-pago">Pago simulado</h2>
+          <p class="texto-pequeno">Elige un método. Esta es una demostración y no se realiza ningún cobro.</p>
+          <div class="metodos" role="radiogroup" aria-label="Método de pago">
+            <label class="metodo"><input type="radio" name="metodo" value="Tarjeta" checked><span>Tarjeta</span></label>
+            <label class="metodo"><input type="radio" name="metodo" value="Transferencia"><span>Transferencia</span></label>
+            <label class="metodo"><input type="radio" name="metodo" value="Efectivo"><span>Efectivo</span></label>
           </div>
+          <div class="modal-acciones">
+            <button type="button" class="boton boton-secundario" id="cancelar-pago">Cancelar</button>
+            <button type="button" class="boton boton-principal" id="confirmar-pago">Confirmar pago simulado</button>
+          </div>
+        </div>
+        <div id="pago-paso-exito" hidden>
+          <div class="exito-icono" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>
+          </div>
+          <h2>Pago simulado completado</h2>
+          <p class="texto">Tu pedido de demostración <strong id="numero-pedido"></strong> se registró correctamente.</p>
+          <div class="modal-acciones">
+            <button type="button" class="boton boton-principal" id="cerrar-exito">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Videos de RCP -->
+    <section class="seccion seccion-fondo" id="rcp">
+      <div class="contenedor">
+        <div class="encabezado-seccion revelar">
+          <p class="etiqueta">Primeros auxilios</p>
+          <h2 class="titulo-seccion">Aprende RCP con videos de apoyo</h2>
+          <p class="texto-centro">Una respuesta rápida puede salvar una vida. Mira estos videos y repasa los pasos básicos.</p>
         </div>
 
-        <div class="tarjeta tarjeta-resumen revelar">
-          <h3 class="subtitulo">Costo total mensual</h3>
-          <div class="tabla-envoltura">
-            <table>
-              <tbody>
-                <tr><td>Materia prima directa</td><td>$55,900.00</td></tr>
-                <tr><td>Mano de obra directa</td><td>$13,000.00</td></tr>
-                <tr><td>Costos indirectos de fabricación (CIF)</td><td>$33,120.00</td></tr>
-                <tr><td>Gastos mensuales estimados</td><td>$9,650.00</td></tr>
-                <tr class="fila-total"><td>Costo total mensual</td><td>$111,670.00</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="calculo">
-            Unidades producidas: 100. Costo promedio por unidad: $1,116.70.
-            Con un margen de utilidad del 50%, el precio al público es de $1,675.05,
-            redondeado a <strong>$1,680 MXN</strong> por monitor.
-          </p>
+        <div class="rejilla-videos">
+          <article class="video-tarjeta revelar">
+            <div class="video-marco" data-youtube="">
+              <div class="video-espera" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>Video en preparación</span>
+              </div>
+            </div>
+            <div class="video-texto">
+              <h3>RCP solo con las manos</h3>
+              <p>Compresiones continuas en el centro del pecho, sin respiraciones de rescate, para adultos que no respiran con normalidad.</p>
+              <a href="https://www.youtube.com/results?search_query=RCP+solo+con+las+manos+Cruz+Roja" target="_blank" rel="noopener" class="enlace-video">Buscar en YouTube</a>
+            </div>
+          </article>
+
+          <article class="video-tarjeta revelar">
+            <div class="video-marco" data-youtube="">
+              <div class="video-espera" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>Video en preparación</span>
+              </div>
+            </div>
+            <div class="video-texto">
+              <h3>Compresiones de pecho</h3>
+              <p>Ritmo de 100 a 120 compresiones por minuto y profundidad adecuada para una RCP efectiva.</p>
+              <a href="https://www.youtube.com/results?search_query=compresiones+de+pecho+RCP+paso+a+paso" target="_blank" rel="noopener" class="enlace-video">Buscar en YouTube</a>
+            </div>
+          </article>
+
+          <article class="video-tarjeta revelar">
+            <div class="video-marco" data-youtube="">
+              <div class="video-espera" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>Video en preparación</span>
+              </div>
+            </div>
+            <div class="video-texto">
+              <h3>Uso del desfibrilador</h3>
+              <p>Cómo usar un desfibrilador externo automático (DEA) mientras llega la ayuda médica.</p>
+              <a href="https://www.youtube.com/results?search_query=como+usar+desfibrilador+DEA+RCP" target="_blank" rel="noopener" class="enlace-video">Buscar en YouTube</a>
+            </div>
+          </article>
         </div>
+
+        <p class="nota-pie revelar">
+          Estos videos son de orientación general. Para practicar con seguridad, toma un curso de RCP certificado.
+          Puedes revisar la guía de la <a href="https://www.redcross.org/cruz-roja/obtener-ayuda/rcp-solo-manos.html" target="_blank" rel="noopener" class="enlace-texto">Cruz Roja</a>.
+        </p>
       </div>
     </section>
 
     <!-- Contacto -->
     <section class="seccion seccion-contacto" id="contacto">
-      <div class="contenedor contacto revelar">
-        <img src="Assests/CardioGen_logo.png" alt="" class="contacto-logo" aria-hidden="true">
-        <h2 class="titulo-seccion">¿Listo para cuidar tu corazón?</h2>
-        <p class="texto">Solicita tu cotización y te ayudamos a elegir el plan adecuado para tu consultorio, clínica o programa.</p>
-        <div class="acciones">
-          <a href="#planes" class="boton boton-principal">Ver planes</a>
-          <a href="#inicio" class="boton boton-secundario">Volver al inicio</a>
+      <div class="contenedor contacto">
+        <div class="contacto-texto revelar">
+          <img src="Assests/CardioGen_logo.png" alt="" class="contacto-logo" aria-hidden="true">
+          <h2 class="titulo-seccion">Solicita información</h2>
+          <p class="texto">Déjanos tus datos y te enviamos información sobre los planes CardioGen.</p>
         </div>
+
+        <form class="formulario revelar" id="formulario-contacto" novalidate>
+          <div class="campo">
+            <label for="campo-nombre">Nombre completo</label>
+            <input type="text" id="campo-nombre" name="nombre" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="campo-correo">Correo electrónico</label>
+            <input type="email" id="campo-correo" name="correo" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="campo-telefono">Teléfono (opcional)</label>
+            <input type="tel" id="campo-telefono" name="telefono" autocomplete="tel">
+          </div>
+          <div class="campo">
+            <label for="campo-interes">Plan de interés</label>
+            <select id="campo-interes" name="interes">
+              <option value="Solo informacion">Solo información</option>
+              <option value="Personal">Personal</option>
+              <option value="Clinica">Clínica</option>
+              <option value="Empresarial">Empresarial</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="campo-mensaje">Mensaje</label>
+            <textarea id="campo-mensaje" name="mensaje" rows="4"></textarea>
+          </div>
+          <button type="submit" class="boton boton-principal boton-bloque">Enviar información</button>
+          <p class="estado-formulario" id="estado-formulario" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
